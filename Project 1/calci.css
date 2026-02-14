@@ -1,0 +1,50 @@
+body{
+    background: linear-gradient(to right, #000000, #cf0505);
+}
+
+#calculator{
+    border: 2px solid rgb(241, 238, 238);
+    height: 520px;
+    width: 250px;
+    border-radius: 5px;
+    background-color: rgb(47, 50, 50);
+
+ 
+  margin: 0 auto;     /* centers horizontally */
+
+
+    
+
+}
+
+#display{
+    margin: 7px;
+    width: 90%;
+    height: 10%;
+    font-size: 40px;
+    background-color: rgb(0, 0, 0);
+     color: aliceblue;
+   
+}
+.buttonContainer{
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    flex-wrap: wrap;
+}
+
+.btn{
+    width: 50px;
+    height: 50px;
+    margin: 10px;
+   
+
+
+}
+
+h1{
+    color: rgb(249, 246, 245);
+    display: flex;
+    justify-content: center;
+    
+}

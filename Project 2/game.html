@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Game</title>
+    <style>
+      body {
+        text-align: center;
+        background: linear-gradient(to right,#4490d2,#000000);
+
+      }
+      input {
+        height: 50px;
+        width: 420px;
+      }
+
+      .btn1{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 50px ;
+
+      }
+
+      .btn{
+        width: 100px;
+        height: 50px;
+        background-color: #000000;
+        color: white;
+
+      }
+      h1{
+        color: white;
+      }
+      .displayResult{
+        background-color: rgb(2, 2, 2);
+        color: white;
+      }
+    </style>
+  </head>
+  <body>
+    <h1 >Project 2-Rock Paper Scissors Game</h1>
+
+    <div class="btn1">
+      <button class="btn"
+  onclick="
+const yourChosen = 'You have chosen Rock';
+let randomNumber = Math.random() * 3;
+let computerChoice;
+
+if (randomNumber < 1) {
+    computerChoice = 'Rock';
+} else if (randomNumber < 2) {
+    computerChoice = 'Paper';
+} else {
+    computerChoice = 'Scissors';
+}
+
+const computerChoiceMsg = `Computer choice is ${computerChoice}`;
+
+let resultMsg;
+
+if (computerChoice === 'Scissors') {
+    resultMsg = 'User Won';
+} else if (computerChoice === 'Rock') {
+    resultMsg = 'It\'s a tie';
+} else if (computerChoice === 'Paper') {
+    resultMsg = 'Computer Won';
+}
+
+const displayResult = `${yourChosen} | ${computerChoiceMsg} | ${resultMsg}`;
+document.querySelector('.displayResult').value = displayResult;
+"
+>
+  Rock
+</button>
+
+    
+
+    <button class="btn" onclick="
+const your_chosen = 'You have chosen Paper';
+let random_number = Math.random() * 3;
+let computer_choice;
+
+if (random_number < 1) {
+    computer_choice = 'Rock';
+} else if (random_number < 2) {
+    computer_choice = 'Paper';
+} else {
+    computer_choice = 'Scissors';
+}
+
+const computer_msg = 'Computer has chosen ' + computer_choice;
+
+let result_Msg;
+
+if (computer_choice === 'Scissors') {
+    result_Msg = 'Computer Won';
+} else if (computer_choice === 'Rock') {
+    result_Msg = 'User Won';
+} else if (computer_choice === 'Paper') {
+    result_Msg = 'It\'s a tie';
+}
+
+let end_result = `${your_chosen} | ${computer_msg} | ${result_Msg}`;
+
+document.querySelector('.displayResult').value = end_result;
+"
+
+
+">Paper</button>
+
+
+   <button class="btn"
+onclick="
+const userChoiceMsg = 'You have chosen Scissors';
+let randomNum = Math.random() * 3;
+let ComputerChoice;
+
+// RANDOM COMPUTER CHOICE
+if (randomNum < 1) {
+    ComputerChoice = 'Rock';
+} else if (randomNum < 2) {
+    ComputerChoice = 'Paper';
+} else {
+    ComputerChoice = 'Scissors';
+}
+
+const computerMsg = `Computer has chosen ${ComputerChoice}`;
+
+let finalMsg;
+
+// GAME LOGIC
+if (ComputerChoice === 'Rock') {
+    finalMsg = 'Computer Won';            // Rock beats Scissors
+} 
+else if (ComputerChoice === 'Paper') {
+     finalMsg = 'User Won';               // Scissors beat Paper
+} 
+else if (ComputerChoice === 'Scissors') {
+     finalMsg = 'It\'s a tie';
+}
+
+let finalResult = `${userChoiceMsg} | ${computerMsg} | ${finalMsg}`;
+
+document.querySelector('.displayResult').value = finalResult;
+">
+  Scissors
+</button>
+
+</div>
+
+    <input class="displayResult" type="text" readonly />
+
+  </body>
+</html>
